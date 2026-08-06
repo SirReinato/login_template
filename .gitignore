@@ -1,0 +1,21 @@
+# Ambiente virtual
+venv/
+ENV/
+env/
+
+# Arquivos compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Banco de dados local
+instance/
+*.db
+
+# Configurações locais
+*.log
+*.env
+
+# Arquivos do VSCode
+.vscode/
